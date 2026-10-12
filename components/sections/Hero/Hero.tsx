@@ -17,19 +17,19 @@ const marqueeBadges = Array.from({ length: 5 }).flatMap(() => techBadges);
 const videoSlides = [
   {
     label: 'Forever E-Commerce Website',
-    src: 'https://res.cloudinary.com/dnd3am4dm/video/upload/v1781224383/Forever-Ecommerce-Video_rsnwqp.mp4',
+    src: 'https://res.cloudinary.com/cexeddv2/video/upload/v1791819251/Forever-Ecommerce-Video.mp4',
   },
   {
     label: 'Resume Builder Website',
-    src: 'https://res.cloudinary.com/dnd3am4dm/video/upload/v1781226485/Resume-Builder-Video_egiyfg.mp4',
+    src: 'https://res.cloudinary.com/cexeddv2/video/upload/v1791819715/Resume-Builder-Video.mp4',
   },
   {
     label: 'Stream Battle Experience',
-    src: 'https://res.cloudinary.com/dnd3am4dm/video/upload/v1781224505/Stream-Battle-Experience_j8vtwg.mp4',
+    src: 'https://res.cloudinary.com/cexeddv2/video/upload/v1791820151/Movie-Site-Video.mp4',
   },
   {
     label: 'The Movies Website',
-    src: 'https://res.cloudinary.com/dnd3am4dm/video/upload/v1780881577/Movies-Website.mp4',
+    src: 'https://res.cloudinary.com/cexeddv2/video/upload/v1791820346/Stream-Battle-Experience.mp4',
   },
 ];
 

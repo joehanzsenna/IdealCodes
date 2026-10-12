@@ -11,7 +11,7 @@ export const projects: Project[] = [
     tech: ['Next.js', 'TypeScript', 'TMDB API', 'Tailwind CSS'],
     liveUrl: '#',
     color: '#2563EB',
-    video: 'https://res.cloudinary.com/dnd3am4dm/video/upload/v1780881577/Movies-Website.mp4',
+    video: 'https://res.cloudinary.com/cexeddv2/video/upload/v1791820151/Movie-Site-Video.mp4',
   },
   {
     id: 'forever-ecommerce',
@@ -22,7 +22,7 @@ export const projects: Project[] = [
     tech: ['React', 'Node.js', 'MongoDB', 'Stripe'],
     liveUrl: '#',
     color: '#7c3aed',
-    video: 'https://res.cloudinary.com/dnd3am4dm/video/upload/v1781224383/Forever-Ecommerce-Video_rsnwqp.mp4',
+    video: 'https://res.cloudinary.com/cexeddv2/video/upload/v1791819251/Forever-Ecommerce-Video.mp4',
   },
   {
     id: 'stream-battle',
@@ -33,7 +33,7 @@ export const projects: Project[] = [
     tech: ['Next.js', 'TypeScript', 'Supabase', 'Framer Motion'],
     liveUrl: '#',
     color: '#f97316',
-    video: 'https://res.cloudinary.com/dnd3am4dm/video/upload/v1781224505/Stream-Battle-Experience_j8vtwg.mp4',
+    video: 'https://res.cloudinary.com/cexeddv2/video/upload/v1791820346/Stream-Battle-Experience.mp4',
   },
   {
     id: 'resume-builder',
@@ -44,7 +44,7 @@ export const projects: Project[] = [
     tech: ['React', 'TypeScript', 'Tailwind CSS'],
     liveUrl: '#',
     color: '#10b981',
-    video: 'https://res.cloudinary.com/dnd3am4dm/video/upload/v1781226485/Resume-Builder-Video_egiyfg.mp4',
+    video: 'https://res.cloudinary.com/cexeddv2/video/upload/v1791819715/Resume-Builder-Video.mp4',
   },
   {
     // Placeholder: update with a real project (add a `video` to show a demo reel).
