@@ -47,15 +47,15 @@ export const projects: Project[] = [
     video: 'https://res.cloudinary.com/cexeddv2/video/upload/v1791819715/Resume-Builder-Video.mp4',
   },
   {
-    // Placeholder: update with a real project (add a `video` to show a demo reel).
-    id: 'project-five',
-    title: 'Corporate Website',
+    id: 'skin-beauty-ecommerce',
+    title: 'Skin Beauty E-Commerce',
     description:
-      'A polished corporate website with a service showcase, team section, and lead-capture forms. Replace this with your own project details and demo video.',
-    category: 'Corporate',
-    tech: ['Next.js', 'TypeScript', 'Mantine UI'],
-    liveUrl: '#',
+      'A stylish e-commerce platform for skin beauty products with seamless shopping, personalized recommendations, and secure checkout for a delightful online retail experience.',
+    category: 'E-Commerce',
+    tech: ['React', 'Tailwind CSS', 'Node.js', 'Supabase', 'Redux', 'Framer Motion'],
+    liveUrl: 'https://skin-beauty-web-storefront.vercel.app/',
     color: '#0EA5E9',
+    video: 'https://res.cloudinary.com/cexeddv2/video/upload/v1796176609/Screen_Recording_2026-11-22_030038.mp4',
   },
   {
     // Placeholder: update with a real project (add a `video` to show a demo reel).
